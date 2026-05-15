@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>马爸爸的电台</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="header-content">
+        <div class="station-info">
+          <div class="station-avatar" id="stationAvatar">🎙️</div>
+          <div class="station-details">
+            <div class="station-name-row">
+              <h1 class="station-name">马爸爸的电台</h1>
+              <span class="live-badge">ON AIR</span>
+            </div>
+            <span class="station-source" id="stationSource">📀 本地歌单</span>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="clock" id="clock">00:00</div>
+          <div class="weather-widget" id="weatherWidget">
+            <span class="weather-icon" id="weatherIcon">☀️</span>
+            <span class="weather-temp" id="weatherTemp">--°</span>
+            <span class="weather-desc" id="weatherDesc">--</span>
+          </div>
+          <button class="theme-toggle" id="themeToggle" title="调参">🎛️</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <!-- Left: Player -->
+      <main class="player-section">
+        <!-- Now Playing -->
+        <div class="now-playing" id="nowPlaying">
+          <div class="album-art-container">
+            <div class="album-art-glow" id="albumGlow"></div>
+            <img class="album-art" id="albumArt" src="assets/images/placeholder.svg" alt="专辑封面">
+            <div class="playing-indicator" id="playingIndicator">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="track-info">
+            <h2 class="track-title" id="trackTitle">等待播放</h2>
+            <p class="track-artist" id="trackArtist">马爸爸</p>
+            <p class="track-tags" id="trackTags"></p>
+          </div>
+          <div class="progress-area">
+            <div class="progress-bar" id="progressBar">
+              <div class="progress-fill" id="progressFill"></div>
+              <div class="progress-thumb" id="progressThumb"></div>
+            </div>
+            <div class="time-display">
+              <span id="timeCurrent">0:00</span>
+              <span id="timeTotal">0:00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="player-controls">
+          <button class="ctrl-btn" id="shuffleBtn" title="随机">🔀</button>
+          <button class="ctrl-btn" id="prevBtn" title="上一首">⏮</button>
+          <button class="ctrl-btn play-btn" id="playBtn" title="播放">▶</button>
+          <button class="ctrl-btn" id="nextBtn" title="下一首">⏭</button>
+          <button class="ctrl-btn" id="repeatBtn" title="单曲循环">🔁</button>
+          <div class="volume-control">
+            <button class="ctrl-btn" id="muteBtn" title="静音">🔊</button>
+            <div class="volume-slider-container">
+              <div class="volume-slider" id="volumeSlider">
+                <div class="volume-fill" id="volumeFill"></div>
+                <div class="volume-thumb" id="volumeThumb"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DJ Status -->
+        <div class="dj-status" id="djStatus">
+          <span class="dj-label">🎙️ DJ</span>
+          <span class="dj-text" id="djText">准备就绪</span>
+        </div>
+
+        <!-- Mood Selector -->
+        <div class="mood-selector" id="moodSelector">
+          <span class="mood-label">当前情绪</span>
+          <div class="mood-buttons">
+            <button class="mood-btn" data-mood="happy">😊 开心</button>
+            <button class="mood-btn" data-mood="calm">😌 平静</button>
+            <button class="mood-btn" data-mood="sad">😢 伤感</button>
+            <button class="mood-btn" data-mood="energetic">🔥 燃</button>
+            <button class="mood-btn" data-mood="nostalgic">🌙 思念</button>
+            <button class="mood-btn active" data-mood="auto">🎯 自动</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- Right: Playlist -->
+      <aside class="playlist-section">
+        <div class="playlist-header">
+          <h3>播放列表</h3>
+          <span class="playlist-count" id="playlistCount">0 首</span>
+        </div>
+        <div class="playlist-scroll" id="playlistScroll">
+          <ul class="playlist" id="playlist"></ul>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Theme Panel (hidden by default) -->
+    <div class="theme-panel" id="themePanel">
+      <div class="theme-panel-header">
+        <h3>视觉调参</h3>
+        <button class="theme-close" id="themeClose">✕</button>
+      </div>
+      <div class="theme-controls">
+        <div class="theme-group">
+          <label>主色调</label>
+          <input type="range" class="theme-slider" id="huePrimary" min="0" max="360" value="256">
+          <span class="theme-value" id="huePrimaryVal">256°</span>
+        </div>
+        <div class="theme-group">
+          <label>辅色调</label>
+          <input type="range" class="theme-slider" id="hueSecondary" min="0" max="360" value="330">
+          <span class="theme-value" id="hueSecondaryVal">330°</span>
+        </div>
+        <div class="theme-group">
+          <label>模糊度</label>
+          <input type="range" class="theme-slider" id="blurAmount" min="0" max="120" value="71">
+          <span class="theme-value" id="blurAmountVal">71px</span>
+        </div>
+        <div class="theme-group">
+          <label>亮度</label>
+          <input type="range" class="theme-slider" id="brightness" min="50" max="150" value="100">
+          <span class="theme-value" id="brightnessVal">100%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Audio element (hidden) -->
+    <audio id="audioPlayer" preload="auto"></audio>
+  </div>
+
+  <script src="js/particles.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/netease.js"></script>
+</body>
+</html>

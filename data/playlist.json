@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ni_zai_wo_shen_bian",
+    "title": "你在我身边",
+    "artist": "马爸爸",
+    "file": "assets/songs/你在我身边_v2.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 187,
+    "tags": { "moods": ["happy", "calm"], "weather": ["sunny", "clear"], "time": ["morning", "day"], "energy": 0.5, "tempo": "medium" }
+  },
+  {
+    "id": "xi_huan_ni_mei_dao_li",
+    "title": "喜欢你没道理",
+    "artist": "马爸爸",
+    "file": "assets/songs/喜欢你没道理_v2.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 195,
+    "tags": { "moods": ["happy", "energetic"], "weather": ["sunny", "clear"], "time": ["morning", "day", "evening"], "energy": 0.8, "tempo": "fast" }
+  },
+  {
+    "id": "lian_ai_xun_huan",
+    "title": "恋爱循环",
+    "artist": "马爸爸",
+    "file": "assets/songs/恋爱循环_v2.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 203,
+    "tags": { "moods": ["happy", "energetic"], "weather": ["sunny", "clear", "cloudy"], "time": ["day", "evening"], "energy": 0.9, "tempo": "fast" }
+  },
+  {
+    "id": "qian_shou",
+    "title": "牵手",
+    "artist": "马爸爸",
+    "file": "assets/songs/牵手_v2.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 178,
+    "tags": { "moods": ["happy", "calm"], "weather": ["sunny", "clear", "cloudy"], "time": ["evening", "night"], "energy": 0.4, "tempo": "medium" }
+  },
+  {
+    "id": "ni_shi_wo_de_chong_dian_bao",
+    "title": "你是我的充电宝",
+    "artist": "马爸爸",
+    "file": "assets/songs/你是我的充电宝_v2.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 185,
+    "tags": { "moods": ["happy", "energetic"], "weather": ["sunny", "clear"], "time": ["morning", "day"], "energy": 0.85, "tempo": "fast" }
+  },
+  {
+    "id": "deng_yi_ge_ren",
+    "title": "等一个人",
+    "artist": "马爸爸",
+    "file": "assets/songs/等一个人_v2.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 200,
+    "tags": { "moods": ["sad", "nostalgic", "calm"], "weather": ["rainy", "cloudy", "snowy"], "time": ["evening", "night"], "energy": 0.25, "tempo": "slow" }
+  },
+  {
+    "id": "gu_ren_bu_lai",
+    "title": "故人不来",
+    "artist": "马爸爸",
+    "file": "assets/songs/故人不来_v2.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 210,
+    "tags": { "moods": ["sad", "nostalgic", "calm"], "weather": ["rainy", "cloudy"], "time": ["night", "evening"], "energy": 0.2, "tempo": "slow" }
+  },
+  {
+    "id": "ye_tai_chang",
+    "title": "夜太长了",
+    "artist": "马爸爸",
+    "file": "assets/songs/夜太长_v3b_A_2m50s.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 170,
+    "tags": { "moods": ["sad", "nostalgic"], "weather": ["rainy", "cloudy", "snowy", "night"], "time": ["night", "midnight"], "energy": 0.15, "tempo": "slow" }
+  },
+  {
+    "id": "wan_an_bao_bei",
+    "title": "晚安宝贝",
+    "artist": "马爸爸",
+    "file": "assets/songs/晚安宝贝_v2.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 165,
+    "tags": { "moods": ["calm", "nostalgic"], "weather": ["night", "cloudy", "rainy"], "time": ["night", "midnight"], "energy": 0.2, "tempo": "slow" }
+  },
+  {
+    "id": "ye_bai_he_ye_you_chun_tian",
+    "title": "野百合也有春天",
+    "artist": "马爸爸",
+    "file": "assets/songs/野百合也有春天_cover.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 220,
+    "tags": { "moods": ["calm", "nostalgic", "sad"], "weather": ["sunny", "clear", "cloudy"], "time": ["day", "evening"], "energy": 0.35, "tempo": "medium" }
+  },
+  {
+    "id": "guang_yin",
+    "title": "光阴",
+    "artist": "马爸爸",
+    "file": "assets/songs/guangyin_e0937d9f.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 200,
+    "tags": { "moods": ["calm", "nostalgic"], "weather": ["clear", "cloudy", "rainy"], "time": ["evening", "night", "day"], "energy": 0.3, "tempo": "slow" }
+  },
+  {
+    "id": "re_xue_bgm",
+    "title": "燃向背景曲",
+    "artist": "马爸爸电台",
+    "file": "assets/songs/bgm_energetic.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 180,
+    "tags": { "moods": ["energetic"], "weather": ["sunny", "clear"], "time": ["morning", "day"], "energy": 0.95, "tempo": "fast" }
+  },
+  {
+    "id": "zen_jing_bgm",
+    "title": "宁静治愈曲",
+    "artist": "马爸爸电台",
+    "file": "assets/songs/bgm_calm.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 200,
+    "tags": { "moods": ["calm"], "weather": ["clear", "cloudy", "rainy"], "time": ["morning", "day", "night"], "energy": 0.15, "tempo": "slow" }
+  },
+  {
+    "id": "gu_feng_bgm",
+    "title": "山水古风",
+    "artist": "马爸爸电台",
+    "file": "assets/songs/bgm_gufeng.mp3",
+    "cover": "assets/images/placeholder.svg",
+    "duration": 190,
+    "tags": { "moods": ["calm", "nostalgic"], "weather": ["clear", "cloudy", "rainy"], "time": ["day", "evening", "night"], "energy": 0.15, "tempo": "slow" }
+  }
+]
